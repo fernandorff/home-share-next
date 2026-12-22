@@ -1,12 +1,12 @@
-# Home Share
+# Home Share (legacy Next.js version)
+
+> **Ancienne version.** Voici la version d'origine de Home Share, en Next.js 16 + Prisma 7, conservée comme référence. L'application utilise maintenant un serveur Rust (Axum) avec un front end React + Vite : [home-share-app](https://github.com/fernandorff/home-share-app), en ligne sur https://homeshare.fernandorffdev.com.
 
 🌐 [English](README.md) · [Português](README.pt-BR.md) · [Español](README.es.md) · **Français**
 
 Dépenses partagées du foyer : enregistrez les dépenses, répartissez-les entre colocataires
 (**à parts égales**, **par montant** ou **avec un curseur en %**), et voyez **qui doit quoi à qui**.
 Comprend une liste de courses, des plateformes de paiement et la prise en charge de plusieurs foyers.
-
-**🔗 En ligne :** https://home-share-app-xi.vercel.app
 
 Une interface **rétro éditoriale mono** (esthétique ticket de caisse / grand livre) : police à chasse fixe,
 chiffres tabulaires, filets pointillés et un unique accent « tampon ». Conçue d'abord pour mobile, avec des

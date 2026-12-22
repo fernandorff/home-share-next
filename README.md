@@ -1,12 +1,12 @@
-# Home Share
+# Home Share (legacy Next.js version)
+
+> **Legacy version.** This is the original Next.js 16 + Prisma 7 build of Home Share, kept for reference. The app now runs on a Rust (Axum) server with a React + Vite front end: [home-share-app](https://github.com/fernandorff/home-share-app), live at https://homeshare.fernandorffdev.com.
 
 🌐 **English** · [Português](README.pt-BR.md) · [Español](README.es.md) · [Français](README.fr.md)
 
 Shared household expenses: log spending, split it between housemates (**equally**,
 **by amount**, or **with a % slider**), and see **who owes whom**. Includes a shopping
 list, payment platforms, and multi-household support.
-
-**🔗 Live:** https://home-share-app-xi.vercel.app
 
 A **retro editorial mono** interface (receipt/ledger aesthetic): monospaced, tabular
 numbers, dotted rules, and a single "stamp" accent. Mobile-first, with staggered
